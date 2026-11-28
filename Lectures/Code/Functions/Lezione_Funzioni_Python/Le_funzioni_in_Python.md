@@ -1,7 +1,5 @@
 # LE FUNZIONI IN PYTHON
 
-*Informatica – Classe 3AS – Liceo Scientifico Scienze Applicate*
-
 ## Obiettivi della lezione
 
 Al termine della lezione lo studente sarà in grado di:
