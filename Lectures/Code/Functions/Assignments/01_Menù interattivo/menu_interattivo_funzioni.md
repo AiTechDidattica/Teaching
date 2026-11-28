@@ -2,7 +2,7 @@
 
 ## Specifica del problema:
 
-Rielaborare il programma in linguaggio Python fornito (`menu_interattivo.py`), strutturandone il codice in funzioni secondo i principi della programmazione modulare, senza alterarne le funzionalità ed il comportamento originario.
+Rielaborare la vostra soluzione del programma "Menù interattivo", strutturandone il codice in funzioni secondo i principi della programmazione modulare, senza alterarne le funzionalità ed il comportamento originario.
 
 ## Richieste aggiuntive:
 
