@@ -32,7 +32,7 @@ print("Il fattoriale è:", risultato)
 Questa funzione controlla se un numero è primo restituendo `True` se lo è e `False` altrimenti.
 
 ```python
-def is_primo(num):
+def is_prime(num):
     if num < 2:
         return False
     for i in range(2, int(num ** 0.5) + 1):
@@ -41,7 +41,7 @@ def is_primo(num):
     return True
 
 # Esempio d'uso
-risultato = is_primo(7)
+risultato = is_prime(7)
 print("Il numero è primo:", risultato)
 ```
 
