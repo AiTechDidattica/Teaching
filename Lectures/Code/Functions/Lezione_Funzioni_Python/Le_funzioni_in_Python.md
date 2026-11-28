@@ -2225,5 +2225,3 @@ if __name__ == "__main__":
 > **Prima progetta la funzione, poi implementala.**
 
 ---
-
-*Fine della dispensa.*
