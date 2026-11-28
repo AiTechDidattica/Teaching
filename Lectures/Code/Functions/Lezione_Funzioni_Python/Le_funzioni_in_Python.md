@@ -680,7 +680,7 @@ Un numero intero è definito primo se è maggiore di 1 ed è divisibile esclusiv
 La seguente funzione restituisce un valore booleano (`True` o `False`).
 
 ```python
-def is_primo(num):
+def is_prime(num):
     if num < 2:
         return False
 
@@ -692,7 +692,7 @@ def is_primo(num):
 
 
 def main():
-    risultato = is_primo(7)
+    risultato = is_prime(7)
     print("Il numero è primo:", risultato)
 
 
@@ -715,7 +715,7 @@ Se invece il ciclo termina senza individuare alcun divisore, la funzione restitu
 Il risultato di una funzione che restituisce un valore booleano può anche essere utilizzato direttamente all'interno di una condizione.
 
 ```python
-if is_primo(7):
+if is_prime(7):
     print("Il numero è primo")
 else:
     print("Il numero non è primo")
