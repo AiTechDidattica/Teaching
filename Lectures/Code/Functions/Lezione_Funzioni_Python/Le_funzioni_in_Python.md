@@ -2,19 +2,6 @@
 
 ## Obiettivi della lezione
 
-Al termine della lezione lo studente sarà in grado di:
-
-- Comprendere il concetto di funzione ed i vantaggi della programmazione modulare.
-- Distinguere le funzioni built-in dalle funzioni definite dall'utente.
-- Definire ed invocare una funzione.
-- Utilizzare parametri formali, argomenti e valori di ritorno.
-- Comprendere la differenza tra `print()` e `return`.
-- Distinguere le variabili locali dalle variabili globali.
-- Comprendere le modalità di passaggio degli oggetti mutabili ed immutabili.
-- Utilizzare parametri opzionali ed argomenti nominali.
-- Progettare programmi strutturati mediante funzioni.
-- Comprendere il concetto generale di ricorsione.
-
 ## Indice
 
 | N. | Argomento |
