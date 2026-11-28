@@ -1,7 +1,5 @@
 # LE FUNZIONI IN PYTHON
 
-## Obiettivi della lezione
-
 ## Indice
 
 | N. | Argomento |
