@@ -832,7 +832,7 @@ ORDER BY
 
 ---
 
-## 10. Breve verifica finale per la classe
+## 10. Breve verifica finale
 
 1. Quale tabella dobbiamo creare prima di CORSI, e perché?
 2. Quale delle due tabelle contiene `codice_docente` come chiave esterna?
@@ -867,7 +867,7 @@ ORDER BY
 6. Eseguire `UPDATE` e `DELETE` con attenzione alla clausola `WHERE` e ai vincoli referenziali.
 7. Costruire le query partendo dagli attributi da visualizzare, poi dalle tabelle da collegare e infine dalle condizioni, dai raggruppamenti e dagli ordinamenti.
 
-> **Promemoria per il docente:** conservare una copia del database appena popolato, prima delle prove di `UPDATE` e `DELETE`, in modo da poter ripartire sempre dalla situazione iniziale.
+> **Promemoria:** conservare una copia del database appena popolato, prima delle prove di `UPDATE` e `DELETE`, in modo da poter ripartire sempre dalla situazione iniziale.
 
 ---
 
