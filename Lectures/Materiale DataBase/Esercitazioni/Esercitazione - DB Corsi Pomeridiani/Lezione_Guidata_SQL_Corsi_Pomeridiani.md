@@ -44,16 +44,13 @@ La scuola organizza corsi pomeridiani. Desidera memorizzare:
 Schema riassuntivo:
 
 ```text
-DOCENTI (1) ───────── (N) CORSI
-                             │
-                             │ (1)
-                             │
-                             │ (N)
-                         ISCRIZIONI
-                             │ (N)
-                             │
-                             │ (1)
-                         STUDENTI
+DOCENTI (1) ───────────── (N) CORSI
+                                │ (1)
+                                │ 
+                                │
+                                │ (N)
+STUDENTI (1) ───────── (N) ISCRIZIONI
+                             
 ```
 
 > Lo schema mostrato è **logico-relazionale**, perché presenta direttamente le tabelle e le chiavi esterne. Le indicazioni `1` e `N` evidenziano le molteplicità delle relazioni.
