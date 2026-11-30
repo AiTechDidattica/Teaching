@@ -109,6 +109,7 @@ print("Index of kiwi:", kiwi_index)
 fruits = ["apple", "banana", "cherry"]
 
 print("banana" in fruits)
+print("banana" not in fruits)
 print("kiwi" not in fruits)
 ```
 
@@ -116,6 +117,7 @@ print("kiwi" not in fruits)
 
 ```text
 True
+False
 True
 ```
 
