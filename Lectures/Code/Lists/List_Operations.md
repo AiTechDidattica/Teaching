@@ -103,3 +103,20 @@ print("Copied fruits:", fruits_copy)
 kiwi_index = fruits.index("kiwi")
 print("Index of kiwi:", kiwi_index)
 ```
+## Verificare se un elemento è presente: `in` e `not in`
+
+```python
+fruits = ["apple", "banana", "cherry"]
+
+print("banana" in fruits)
+print("kiwi" not in fruits)
+```
+
+**Output:**
+
+```text
+True
+True
+```
+
+**Spiegazione:** `in` verifica la presenza di un elemento; `not in` verifica la sua assenza. Entrambi producono un valore booleano.
