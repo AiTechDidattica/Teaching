@@ -2,7 +2,6 @@
 
 **Argomento:** Progettazione e gestione di un database relazionale  
 **Scenario:** Gestione di una società sportiva  
-**Durata di riferimento:** 60 minuti  
 **Ambiente di lavoro:** DB Browser for SQLite
 
 ---
@@ -210,5 +209,3 @@ Ordinare i risultati in ordine crescente rispetto all'ora della partita.
 **SUGGERIMENTO:** Utilizzare due tabelle distinte, effettuando due `JOIN` verso la tabella SQUADRE, una per la squadra ospitante e una per la squadra ospite. Utilizzare alias differenti per distinguere i due ruoli, `WHERE` per selezionare la data richiesta ed `ORDER BY` per ordinare i risultati.
 
 ---
-
-**Fine dell'esercitazione.**
